@@ -38,6 +38,29 @@
 
 ---
 
+---
+
+<!-- PAPER SECTION -->
+<div align="center">
+
+### 📄 LiberNet: Prova de Soberania
+
+<p align="center" style="font-size: 1.1em; color: #aaa; max-width: 640px; margin: 0 auto 20px;">
+  <em>One person built a complete sovereign communication ecosystem — relay, social network, E2E messenger, Lightning wallet, decentralized identity, and authentication — all in production, in the app stores, with real users. This document is the record.</em>
+</p>
+
+<p align="center">
+  <a href="https://libernet.app/paper">
+    <img src="https://img.shields.io/badge/🌐_Read_Online-libernet.app/paper-C9A84C?style=for-the-badge" alt="Read online" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/lucianocasalunga/libernet-paper">
+    <img src="https://img.shields.io/badge/📂_Repository-libernet--paper-8B5CF6?style=for-the-badge" alt="Repository" />
+  </a>
+</p>
+
+</div>
+
 <!-- ABOUT SECTION -->
 <table>
 <tr>
