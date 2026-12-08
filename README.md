@@ -54,7 +54,7 @@
     <img src="https://img.shields.io/badge/🌐_Read_Online-libernet.app/paper-C9A84C?style=for-the-badge" alt="Read online" />
   </a>
   &nbsp;
-  <a href="https://github.com/lucianocasalunga/libernet-paper">
+  <a href="https://github.com/lucianocasalunga/libernet-whitepaper">
     <img src="https://img.shields.io/badge/📂_Repository-libernet--paper-8B5CF6?style=for-the-badge" alt="Repository" />
   </a>
 </p>
