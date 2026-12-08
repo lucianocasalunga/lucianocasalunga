@@ -23,9 +23,6 @@
   <a href="https://njump.me/npub1nvcezhw3gze5waxtvrzzls8qzhvqpn087hj0s2jl948zr4egq0jqhm3mrr">
     <img src="https://img.shields.io/badge/Nostr-@LucianoBarak-8B5CF6?style=for-the-badge&logo=lightning&logoColor=white" alt="Nostr" />
   </a>
-  <a href="https://youtube.com/@lucianocasalunga">
-    <img src="https://img.shields.io/badge/YouTube-Israel_Liber-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-  </a>
   <a href="https://twitter.com/LucianoBarak">
     <img src="https://img.shields.io/badge/Twitter-@LucianoBarak-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
   </a>
@@ -38,12 +35,10 @@
 
 ---
 
----
-
 <!-- PAPER SECTION -->
 <div align="center">
 
-### 📄 LiberNet: Prova de Soberania
+### 📄 LiberNet: Proof of Sovereignty
 
 <p align="center" style="font-size: 1.1em; color: #aaa; max-width: 640px; margin: 0 auto 20px;">
   <em>One person built a complete sovereign communication ecosystem — relay, social network, E2E messenger, Lightning wallet, decentralized identity, and authentication — all in production, in the app stores, with real users. This document is the record.</em>
@@ -55,11 +50,13 @@
   </a>
   &nbsp;
   <a href="https://github.com/lucianocasalunga/libernet-whitepaper">
-    <img src="https://img.shields.io/badge/📂_Repository-libernet--paper-8B5CF6?style=for-the-badge" alt="Repository" />
+    <img src="https://img.shields.io/badge/📂_Repository-libernet--whitepaper-8B5CF6?style=for-the-badge" alt="Repository" />
   </a>
 </p>
 
 </div>
+
+---
 
 <!-- ABOUT SECTION -->
 <table>
@@ -71,9 +68,10 @@
 ```typescript
 const barak = {
     name: "Luciano Casalunga",
-    aka: "Barak",
+    aka: "Barak BenShlomo",
     age: 57,
     location: "Israel 🇮🇱",
+    citizenship: ["Brazil 🇧🇷", "Liberland 🏳️"],
     role: "Digital Infrastructure Architect",
 
     mission: "Building the infrastructure of digital freedom",
@@ -87,7 +85,7 @@ const barak = {
         "Linux Distribution Development"
     ],
 
-    philosophy: "Digital freedom isn't a concept — it's infrastructure"
+    philosophy: "Sovereignty is not granted — it is built"
 };
 ```
 
@@ -98,7 +96,7 @@ const barak = {
 
 <div align="center">
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=lucianocasalunga&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=F7931A&text_color=ffffff" width="100%" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=lucianocasalunga&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=F7931A&text_color=ffffff" width="100%" alt="GitHub Stats" />
 
 </div>
 
@@ -110,7 +108,7 @@ const barak = {
         <span style="color: #888;">Public Repositories</span>
       </td>
       <td align="center" width="33%">
-        <strong style="color: #F7931A; font-size: 1.8em;">4</strong><br/>
+        <strong style="color: #F7931A; font-size: 1.8em;">6</strong><br/>
         <span style="color: #888;">Production Projects</span>
       </td>
       <td align="center" width="33%">
@@ -150,7 +148,7 @@ gantt
     section Nostr
     Nostr + GitHub (start)           :2021, 2026
     LiberNet Ecosystem               :2023, 2026
-    NIP-95 / Nexus                   :2026, 2026
+    Nexus P2P / macOS                :2026, 2026
 ```
 
 <table>
@@ -265,7 +263,7 @@ I authored NIP-95 (Nexus) and implemented the other NIPs below in the LiberNet r
 ---
 
 <!-- PROJECTS SECTION -->
-<h2 align="center">💼 LiberNet Ecosystem - Production Projects</h2>
+<h2 align="center">💼 LiberNet Ecosystem — Production Projects</h2>
 
 <table>
 <tr>
@@ -274,16 +272,18 @@ I authored NIP-95 (Nexus) and implemented the other NIPs below in the LiberNet r
 <h3 align="center">🎥 LiberMedia</h3>
 <div align="center">
 
-[![LiberMedia](https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=lucianocasalunga&repo=libermedia&theme=radical&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=F7931A)](https://github.com/lucianocasalunga/libermedia)
+[![LiberMedia](https://github-readme-stats.vercel.app/api/pin/?username=lucianocasalunga&repo=libermedia&theme=radical&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=F7931A)](https://github.com/lucianocasalunga/libermedia)
 
-**Decentralized File Hosting**
+**Decentralized Social Network & File Hosting**
+
+Feed, posts, videos, NIP-29 groups, E2E DMs (NIP-17),<br/>Lightning zaps, auto-translation. Web · Android · iOS · macOS.
 
 ![Status](https://img.shields.io/badge/Status-PRODUCTION-00C853?style=flat-square)
-![Users](https://img.shields.io/badge/Users-Active-8B5CF6?style=flat-square)
+![License](https://img.shields.io/badge/License-AGPLv3-8B5CF6?style=flat-square)
 
 `Nostr` `Lightning` `NIP-96` `Python` `PostgreSQL`
 
-[🔗 Demo](https://media.libernet.app) | [📖 Docs](https://github.com/lucianocasalunga/libermedia)
+[🔗 Live](https://media.libernet.app) · [📖 Repo](https://github.com/lucianocasalunga/libermedia)
 
 </div>
 </td>
@@ -292,18 +292,18 @@ I authored NIP-95 (Nexus) and implemented the other NIPs below in the LiberNet r
 <h3 align="center">🤖 Sofia</h3>
 <div align="center">
 
-[![Sofia](https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=lucianocasalunga&repo=sofia-web&theme=radical&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=F7931A)](https://github.com/lucianocasalunga/sofia-web)
-
-**First Nostr-Native AI**
+**First Nostr-Native AI Assistant**
 
 _From Linux Sofia (1990s) to AI Sofia (2024)_
 
+Responds to DMs and NIP-29 group mentions.<br/>All communication via NIP-17 gift wrap — no plaintext touches third-party servers.
+
 ![Status](https://img.shields.io/badge/Status-PRODUCTION-00C853?style=flat-square)
-![Model](https://img.shields.io/badge/Model-GPT--4o-412991?style=flat-square)
+![Repo](https://img.shields.io/badge/Repo-Private-555555?style=flat-square)
 
-`GPT-4o` `Nostr` `RAG` `ML` `Lightning`
+`GPT-4o` `Nostr` `NIP-17` `NIP-29` `Lightning`
 
-[🔗 Demo](https://sofia.libernet.app) | [📖 Docs](https://github.com/lucianocasalunga/sofia-web)
+[🔗 Live](https://sofia.libernet.app)
 
 </div>
 </td>
@@ -311,19 +311,21 @@ _From Linux Sofia (1990s) to AI Sofia (2024)_
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">💬 LiberChat</h3>
+<h3 align="center">💬 MaKoré</h3>
 <div align="center">
 
-[![LiberChat](https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=lucianocasalunga&repo=liberchat&theme=radical&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=F7931A)](https://github.com/lucianocasalunga/liberchat)
+**E2E Encrypted Messenger**
 
-**Nostr Chat Client**
+NIP-44 static encryption — plaintext never touches the server.<br/>Biometrics (Face ID / Touch ID). Interoperable with the Nostr ecosystem.
 
 ![Status](https://img.shields.io/badge/Status-PRODUCTION-00C853?style=flat-square)
-![PWA](https://img.shields.io/badge/PWA-Enabled-5A0FC8?style=flat-square)
+![AppStore](https://img.shields.io/badge/App_Store-Available-0D96F6?style=flat-square)
+![PlayStore](https://img.shields.io/badge/Google_Play-Available-00C853?style=flat-square)
+![Repo](https://img.shields.io/badge/Repo-Private-555555?style=flat-square)
 
-`NIP-04` `E2E Encryption` `PWA` `i18n`
+`NIP-44` `E2E Encryption` `iOS` `Android` `macOS`
 
-[🔗 Demo](https://chat.libernet.app) | [📖 Docs](https://github.com/lucianocasalunga/liberchat)
+[🔗 Download](https://libernet.app/downloads)
 
 </div>
 </td>
@@ -332,16 +334,17 @@ _From Linux Sofia (1990s) to AI Sofia (2024)_
 <h3 align="center">⚡ LiberNet Relay</h3>
 <div align="center">
 
-[![Relay](https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=lucianocasalunga&repo=libernet-relay&theme=radical&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=F7931A)](https://github.com/lucianocasalunga/libernet-relay)
+**Custom Nostr Relay (strfry)**
 
-**Custom Nostr Relay**
+Write-policy plugin with bot detection, rate limiting,<br/>NSFW filtering and allowlist management.
 
-![Status](https://img.shields.io/badge/Status-STABLE-00C853?style=flat-square)
+![Status](https://img.shields.io/badge/Status-PRODUCTION-00C853?style=flat-square)
 ![Uptime](https://img.shields.io/badge/Uptime-99.9%25-00C853?style=flat-square)
+![Repo](https://img.shields.io/badge/Repo-Private-555555?style=flat-square)
 
-`Rust` `WebSocket` `High Performance`
+`Rust` `strfry` `WebSocket` `Python` `NIP-86`
 
-[🔗 Relay](wss://relay.libernet.app) | [📖 Docs](https://github.com/lucianocasalunga/libernet-relay)
+[🔗 Relay](wss://relay.libernet.app)
 
 </div>
 </td>
@@ -351,7 +354,7 @@ _From Linux Sofia (1990s) to AI Sofia (2024)_
 ---
 
 <!-- LATEST PROJECTS SECTION -->
-<h2 align="center">🔬 Latest Projects - Pushing Nostr Forward</h2>
+<h2 align="center">🔬 Latest Projects — Pushing Nostr Forward</h2>
 
 <table>
 <tr>
@@ -360,19 +363,18 @@ _From Linux Sofia (1990s) to AI Sofia (2024)_
 <h3 align="center">🌐 Nexus Relay</h3>
 <div align="center">
 
-[![Nexus](https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=lucianocasalunga&repo=nexus-relay&theme=radical&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=F7931A)](https://github.com/lucianocasalunga/nexus-relay)
+[![Nexus](https://github-readme-stats.vercel.app/api/pin/?username=lucianocasalunga&repo=nexus-peer&theme=radical&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=F7931A)](https://github.com/lucianocasalunga/nexus-peer)
 
 **World's First Hybrid P2P Nostr Relay**
 
 ![Status](https://img.shields.io/badge/Status-PRODUCTION-00C853?style=flat-square)
 ![NIP](https://img.shields.io/badge/NIP--95-Author-8B5CF6?style=flat-square)
 
-`WebRTC` `P2P` `TypeScript` `NIP-95` `Redis`
+`WebRTC` `P2P` `Go` `NIP-95` `Redis` `Negentropy`
 
-Clients cache and share events directly via WebRTC.
-First P2P event transfer achieved April 2026.
+Clients cache and share events directly via WebRTC.<br/>First P2P event transfer achieved April 2026.
 
-[🔗 Live](https://nexus.libernet.app/dashboard.html) | [📜 NIP-95 PR](https://github.com/nostr-protocol/nips/pull/2293)
+[🔗 Live](https://nexus.libernet.app/dashboard.html) · [📜 NIP-95 PR](https://github.com/nostr-protocol/nips/pull/2293)
 
 </div>
 </td>
@@ -381,19 +383,54 @@ First P2P event transfer achieved April 2026.
 <h3 align="center">📊 Feed Engine</h3>
 <div align="center">
 
-[![Feed Engine](https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=lucianocasalunga&repo=feed-engine&theme=radical&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=F7931A)](https://github.com/lucianocasalunga/feed-engine)
-
 **Algorithmic Feed Ranking for Nostr Relays**
+
+Trending, Most Zapped, and Global feeds.<br/>Score = Engagement × WoT × Decay + PoW bonus.
 
 ![Status](https://img.shields.io/badge/Status-PRODUCTION-00C853?style=flat-square)
 ![Tests](https://img.shields.io/badge/Tests-87%2F87-00C853?style=flat-square)
+![Repo](https://img.shields.io/badge/Repo-Private-555555?style=flat-square)
 
-`Engagement` `Web of Trust` `PageRank` `Redis`
+`Python` `Redis` `PageRank` `Web of Trust`
 
-Trending, Most Zapped, and Global feeds.
-Score = Engagement x WoT x Decay + PoW bonus.
+</div>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-[📖 Docs](https://github.com/lucianocasalunga/feed-engine)
+<h3 align="center">🪪 LiberID</h3>
+<div align="center">
+
+**Sovereign Digital Identity**
+
+NIP-05 + Lightning Address unified at `user@libernet.app`.<br/>263 active handles. No third-party custody.
+
+![Status](https://img.shields.io/badge/Status-PRODUCTION-00C853?style=flat-square)
+![Handles](https://img.shields.io/badge/Handles-263_active-8B5CF6?style=flat-square)
+![Repo](https://img.shields.io/badge/Repo-Private-555555?style=flat-square)
+
+`NIP-05` `Lightning Address` `Go`
+
+[🔗 Register](https://libernet.app)
+
+</div>
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🔐 LiberAuth</h3>
+<div align="center">
+
+**Decentralized Authentication**
+
+NIP-46 Bunker written in Go. User creates account with<br/>email + password and receives a bunker URL.<br/>The private key never touches the clients.
+
+![Status](https://img.shields.io/badge/Status-PRODUCTION-00C853?style=flat-square)
+![Repo](https://img.shields.io/badge/Repo-Private-555555?style=flat-square)
+
+`NIP-46` `Go` `E2E` `Self-Custody`
+
+[🔗 Live](https://auth.libernet.app)
 
 </div>
 </td>
@@ -410,15 +447,14 @@ Score = Engagement x WoT x Decay + PoW bonus.
 <br/>
 
 **Role:** Logistics + IT Manager Assistant
-**Personal Projects:** LiberNet Ecosystem, YouTube (Israel Liber)
+**Personal Projects:** LiberNet Ecosystem
 **Achievements:**
 - ✅ Complete reconstruction after personal tragedy
 - ✅ Creation of LiberNet ecosystem (6 production projects)
-- ✅ YouTube channel with technical content (40 years of experience)
-- ✅ Return to programming with AI assistance (Python, JavaScript, Docker)
 - ✅ Author of NIP-95: Hybrid P2P Relay Protocol for Nostr
 - ✅ Built world's first P2P Nostr relay (Nexus Relay, 2026)
 - ✅ Created Feed Engine: algorithmic ranking for Nostr relays
+- ✅ All 4 platforms: Web · Android · iOS · macOS
 
 </details>
 
@@ -523,7 +559,7 @@ Score = Engagement x WoT x Decay + PoW bonus.
 
 ### 🎯 Mission
 
-> *"Digital freedom isn't a concept — it's infrastructure."*
+> *"Sovereignty is not granted — it is built."*
 
 Building systems where **everyone can be sovereign**:
 - 🔑 Your keys → Your identity (Nostr)
@@ -597,40 +633,13 @@ values = {
 
 ---
 
-<!-- CONTENT SECTION -->
-<h2 align="center">📺 Content & Community</h2>
-
-<div align="center">
-
-### YouTube - Israel Liber
-
-[![YouTube](https://img.shields.io/badge/YouTube-Israel_Liber-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@lucianocasalunga)
-
-**Content:**
-- 🎥 Decentralized systems development
-- ₿ Bitcoin and Lightning Network in practice
-- 💜 Nostr protocol and NIPs
-- 🇮🇱 Life as a tech immigrant in Israel
-- 📚 40 years of technology stories
-
-### Nostr - Decentralized Network
-
-[![Nostr](https://img.shields.io/badge/Nostr-@LucianoBarak-8B5CF6?style=for-the-badge&logo=lightning&logoColor=white)](https://njump.me/npub1nvcezhw3gze5waxtvrzzls8qzhvqpn087hj0s2jl948zr4egq0jqhm3mrr)
-
-**NIP-05:** `luciano@libernet.app`
-**Relay:** `wss://relay.libernet.app`
-
-</div>
-
----
-
 <!-- GITHUB ACTIVITY -->
 <h2 align="center">📊 GitHub Activity</h2>
 
 <div align="center">
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=lucianocasalunga&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=F7931A&text_color=ffffff&count_private=true&include_all_commits=true" width="49%" alt="GitHub Stats" />
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=lucianocasalunga&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=ffffff&langs_count=8" width="49%" alt="Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=lucianocasalunga&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=F7931A&text_color=ffffff&count_private=true&include_all_commits=true" width="49%" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucianocasalunga&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=ffffff&langs_count=8" width="49%" alt="Top Languages" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=lucianocasalunga&theme=react-dark&hide_border=true&bg_color=0D1117&color=8B5CF6&line=F7931A&point=ffffff" width="98%" alt="Contribution Graph" />
 
@@ -651,9 +660,6 @@ values = {
   <a href="https://njump.me/npub1nvcezhw3gze5waxtvrzzls8qzhvqpn087hj0s2jl948zr4egq0jqhm3mrr">
     <img src="https://img.shields.io/badge/Nostr-npub1nvc...-8B5CF6?style=for-the-badge&logo=lightning&logoColor=white" alt="Nostr" />
   </a>
-  <a href="https://youtube.com/@lucianocasalunga">
-    <img src="https://img.shields.io/badge/YouTube-@lucianocasalunga-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-  </a>
   <a href="https://twitter.com/LucianoBarak">
     <img src="https://img.shields.io/badge/Twitter-@LucianoBarak-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
   </a>
@@ -663,7 +669,12 @@ values = {
   <a href="https://libernet.app">
     <img src="https://img.shields.io/badge/Website-libernet.app-blueviolet?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" />
   </a>
+  <a href="https://www.youtube.com/@lucianocasalunga">
+    <img src="https://img.shields.io/badge/YouTube-Luciano_Casalunga-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
 </p>
+
+**NIP-05:** `luciano@libernet.app` · **Relay:** `wss://relay.libernet.app`
 
 ### 🤝 How to Contribute
 
@@ -703,14 +714,14 @@ Believe in digital freedom? Here's how you can help:
 
 💜 **Nostr Zap**
 <br/>
-<sub>Send zaps to `luciano@libernet.app`</sub>
+<sub>Zap `luciano@libernet.app`</sub>
 
 </td>
 <td align="center" width="16.66%">
 
-📺 **YouTube**
+🪪 **LiberID**
 <br/>
-<sub>Subscribe & share</sub>
+<sub>Register your handle at [libernet.app](https://libernet.app)</sub>
 
 </td>
 </tr>
@@ -737,6 +748,6 @@ Believe in digital freedom? Here's how you can help:
 
 **Built with 💜 for a freer world**
 
-<sub>Last updated: March 2026 | Made with Markdown + HTML + CSS + Lots of ☕</sub>
+<sub>Last updated: December 2026 | luciano@libernet.app</sub>
 
 </div>
